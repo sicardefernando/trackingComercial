@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\views\\factura\\uploadexcel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\views\\factura\\uploadexcel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\models\\reportedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\models\\reportedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\models\\facturadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\models\\facturadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\scripts\\procesarexcelworker.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\scripts\\procesarexcelworker.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\controllers\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|c:\\users\\fer\\documents\\cosas\\proyectosmvc\\trackingcomercial\\trackingcomercial\\trackingcomercial\\app_data\\facturas.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3CEE014-4831-4A08-BD93-EBBB525589F7}|TrackingComercial\\TrackingComercial.csproj|solutionrelative:trackingcomercial\\app_data\\facturas.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReporteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Models\\ReporteDTO.cs",
+              "RelativeDocumentMoniker": "TrackingComercial\\Models\\ReporteDTO.cs",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Models\\ReporteDTO.cs",
+              "RelativeToolTip": "TrackingComercial\\Models\\ReporteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T21:34:28.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Reporte\\Index.cshtml",
+              "RelativeDocumentMoniker": "TrackingComercial\\Views\\Reporte\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Reporte\\Index.cshtml",
+              "RelativeToolTip": "TrackingComercial\\Views\\Reporte\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T21:28:02.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReporteController.cs",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\ReporteController.cs",
+              "RelativeDocumentMoniker": "TrackingComercial\\Controllers\\ReporteController.cs",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\ReporteController.cs",
+              "RelativeToolTip": "TrackingComercial\\Controllers\\ReporteController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAiwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T21:25:42.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TrackingComercial\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TrackingComercial\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T00:17:27.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FacturaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Models\\FacturaDTO.cs",
+              "RelativeDocumentMoniker": "TrackingComercial\\Models\\FacturaDTO.cs",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Models\\FacturaDTO.cs",
+              "RelativeToolTip": "TrackingComercial\\Models\\FacturaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T00:24:45.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TrackingComercial\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TrackingComercial\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T00:17:55.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UploadExcel.cshtml",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Factura\\UploadExcel.cshtml",
+              "RelativeDocumentMoniker": "TrackingComercial\\Views\\Factura\\UploadExcel.cshtml",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Views\\Factura\\UploadExcel.cshtml",
+              "RelativeToolTip": "TrackingComercial\\Views\\Factura\\UploadExcel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T00:31:34.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "procesarExcelWorker.js",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Scripts\\procesarExcelWorker.js",
+              "RelativeDocumentMoniker": "TrackingComercial\\Scripts\\procesarExcelWorker.js",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Scripts\\procesarExcelWorker.js",
+              "RelativeToolTip": "TrackingComercial\\Scripts\\procesarExcelWorker.js",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-31T19:45:01.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Web.config",
+              "RelativeDocumentMoniker": "TrackingComercial\\Web.config",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Web.config",
+              "RelativeToolTip": "TrackingComercial\\Web.config",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-31T20:56:17.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\FacturaController.cs",
+              "RelativeDocumentMoniker": "TrackingComercial\\Controllers\\FacturaController.cs",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\FacturaController.cs",
+              "RelativeToolTip": "TrackingComercial\\Controllers\\FacturaController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T00:25:39.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TrackingComercial\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TrackingComercial\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T00:17:08.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "facturas.json",
+              "DocumentMoniker": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\App_Data\\facturas.json",
+              "RelativeDocumentMoniker": "TrackingComercial\\App_Data\\facturas.json",
+              "ToolTip": "C:\\Users\\Fer\\Documents\\COSAS\\ProyectosMVC\\trackingComercial\\TrackingComercial\\TrackingComercial\\App_Data\\facturas.json",
+              "RelativeToolTip": "TrackingComercial\\App_Data\\facturas.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-31T00:33:25.904Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
